@@ -1,50 +1,182 @@
-<img src="./assets/banner.svg" width="100%" alt="Raj Varshith, 3rd-year CSE student">
+<div align="center">
 
-**Mupparthi Sri Raj Varshith** · 3rd-year CSE · Vardhaman College of Engineering
+<img src="./assets/hero.svg" width="100%" alt="Raj Varshith — software, intelligence and systems" />
 
-```python
-class RajVarshith:
-    role     = "CSE student who turns questions into models"
-    building = "Viral outbreak risk prediction"
-    status   = "Training... (the model and me)"
+<p>
+<a href="#selected-work">WORK</a>　·　
+<a href="#toolkit">TOOLKIT</a>　·　
+<a href="#field-notes">FIELD NOTES</a>　·　
+<a href="#contact">CONTACT</a>
+</p>
 
-    def motto(self):
-        return "Learn from the past. Predict what's next."
-```
+<a href="https://github.com/rajvarshith14">GitHub</a>　/　
+<a href="https://www.linkedin.com/in/m-sri-raj-varshith/">LinkedIn</a>　/　
+<a href="mailto:rajvarshith42@gmail.com">Email</a>
 
-## 🕹️ Choose a command
+</div>
+
+---
+
+<table>
+<tr>
+<td width="66%" valign="top">
+
+### A little context
+
+I'm **Raj Varshith**, a computer science engineering student interested in the space where software, machine learning and useful products meet.
+
+I like building end-to-end systems: understanding the problem, shaping the interface, connecting the data and making the pieces work together.
+
+Currently focused on **AI/ML, full-stack engineering, data and open-source development** — one working project and one meaningful contribution at a time.
+
+</td>
+<td width="34%" valign="top">
+
+### Current coordinates
+
+**01 / Focus**  
+AI/ML · Full-stack
+
+**02 / Learning**  
+DSA · ML workflows · Open source
+
+**03 / Building style**  
+Prototype → validate → refine
+
+**04 / Based in**  
+Hyderabad, India
+
+</td>
+</tr>
+</table>
+
+## Selected work
+
+A small selection of projects across applied AI, product engineering and systems. Open a project to see the brief; follow its title to the repository.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/rajvarshith14/Farmily"><img src="./assets/farmily.svg" width="100%" alt="FARMILY project card" /></a>
 
 <details>
-<summary><code>$ run outbreak_predictor</code></summary>
-<br>
+<summary><strong>Project notes</strong></summary>
 
-<img src="./assets/radar.svg" width="100%" alt="Outbreak radar illustration">
+A farmer-centric digital ecosystem combining a marketplace, agronomic guidance and market information. The work explores multilingual access and practical tools for smallholder farmers.
 
-Can patterns from past pandemics hint at the next viral outbreak? That is what my mini project explores.
-
-```mermaid
-flowchart LR
-    A[Past pandemics] --> B[Find patterns] --> C[Train model] --> D[Outbreak risk]
-```
-
+**Stack:** MERN · AI integrations · APIs
 </details>
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/rajvarshith14/seo-citation-agent"><img src="./assets/recall.svg" width="100%" alt="Recall SEO project card" /></a>
 
 <details>
-<summary><code>$ open farmily</code></summary>
-<br>
+<summary><strong>Project notes</strong></summary>
 
-A MERN platform for farmers: practical tools, market information and a digital marketplace.
+An SEO assistant designed to retain context from previous work and use that history to make future recommendations more useful.
 
+**Stack:** Python · SQLite · Groq
 </details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/rajvarshith14/Vanguard"><img src="./assets/vanguard.svg" width="100%" alt="Vanguard project card" /></a>
 
 <details>
-<summary><code>$ sudo reveal secret</code></summary>
-<br>
+<summary><strong>Project notes</strong></summary>
 
-> Access granted. You're curious enough to click things, so we'll probably get along. Say hi below. 👇
+A concept for milestone-based payments in government construction, exploring how progress verification and transparent payment flows could work together.
 
+**Area:** Product systems · Blockchain concept
+</details>
+</td>
+<td width="50%" valign="top">
+
+<img src="./assets/outbreak.svg" width="100%" alt="Outbreak prediction project card" />
+
+<details>
+<summary><strong>Project notes</strong></summary>
+
+A machine-learning project exploring how historical pandemic data can be used to estimate future outbreak risk.
+
+**Area:** Python · Machine learning
+</details>
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<a href="https://v0-hacathon-team-os.vercel.app"><strong>HackathonTeamOS</strong> — open live demo ↗</a>
+　·　
+<a href="https://github.com/rajvarshith14/Farmily-enterprise"><strong>FARMILY Enterprise</strong> — repository ↗</a>
+
+</div>
+
+## Toolkit
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Languages**
+
+`C` `Java` `Python`  
+`JavaScript` `TypeScript` `SQL`
+
+**Frontend**
+
+`React` `HTML` `CSS`
+
+</td>
+<td width="50%" valign="top">
+
+**Backend & data**
+
+`Node.js` `Express`  
+`MongoDB` `PostgreSQL` `SQLite`
+
+**Current interests**
+
+`Machine Learning`  
+`AI applications` `Data systems`
+
+</td>
+</tr>
+</table>
+
+## Field notes
+
+- **Useful over ornamental.** A feature should solve a real problem.
+- **Understand the system.** Know what happens between the interface, API, model and database.
+- **Show the work.** Prefer clear READMEs, reproducible steps and honest project status.
+- **Keep learning in public.** Small, consistent contributions compound.
+
+<img src="./assets/activity.svg" width="100%" alt="Recent public GitHub activity for rajvarshith14" />
+
+<details>
+<summary><strong>What the activity panel measures</strong></summary>
+
+The panel is generated from GitHub's public Events API and summarizes events returned for this account in the recent 14-day window. It is not the GitHub contribution graph and does not include private activity. GitHub may delay scheduled workflow runs.
 </details>
 
-## 📡 `ping raj`
+## Contact
 
-[LinkedIn](https://www.linkedin.com/in/m-sri-raj-varshith/) · [Email](mailto:rajvarshith42@gmail.com)
+Interested in building something useful together, discussing an idea or collaborating on an open-source project?
+
+<div align="center">
+
+<a href="mailto:rajvarshith42@gmail.com"><strong>Send an email ↗</strong></a>
+　·　
+<a href="https://www.linkedin.com/in/m-sri-raj-varshith/"><strong>Connect on LinkedIn ↗</strong></a>
+　·　
+<a href="https://github.com/rajvarshith14"><strong>Explore my repositories ↗</strong></a>
+
+<br/><br/>
+<sub>Designed with intent. Improved through the work.</sub>
+
+</div>
